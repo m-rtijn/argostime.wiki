@@ -1,4 +1,3 @@
-# Running Argostimè on your computer
 Assuming you [forked the repository](https://github.com/m-rtijn/argostime/fork), you can
 clone it on your own machine using the following command:
 ```shell
