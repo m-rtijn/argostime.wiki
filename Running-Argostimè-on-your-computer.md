@@ -25,3 +25,5 @@ You can now start developing on Argostimè using your favorite editor! Take a lo
 ## Using a dump from a production database
 A simple way to use production data while testing, is to dump a production database and importing this
 dump to a sqlite3 database using the [mysql2sqlite](https://github.com/dumblob/mysql2sqlite) script.
+
+Make sure your sqlite3 database file is in `./instance/test.db`.
