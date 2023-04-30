@@ -21,3 +21,7 @@ flask run -p 8000
 ```
 You can now start developing on Argostimè using your favorite editor! Take a look at the
 [open issues](https://github.com/m-rtijn/argostime/issues) for contribution ideas.
+
+## Using a dump from a production database
+A simple way to use production data while testing, is to dump a production database and importing this
+dump to a sqlite3 database using the [mysql2sqlite](https://github.com/dumblob/mysql2sqlite) script.
